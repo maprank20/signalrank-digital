@@ -1,0 +1,1080 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SignalRank Digital – Local SEO & Google Business Profile | Gujrat, Pakistan</title>
+<meta name="description" content="SignalRank Digital — Gujrat's trusted digital marketing agency for Google Business Profile Optimization, Local SEO, and Social Media Management.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=Lora:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+<style>
+/* ── ROOT ── */
+:root{
+  --ink:    #08111F;
+  --ink2:   #152236;
+  --ink3:   #1E3350;
+  --blue:   #1252A3;
+  --blue2:  #1A68CC;
+  --cyan:   #00B4D8;
+  --gold:   #D4920A;
+  --gold2:  #F5B731;
+  --ice:    #F0F5FB;
+  --white:  #FFFFFF;
+  --muted:  #506480;
+  --muted2: #8BA0B8;
+  --border: rgba(18,82,163,.13);
+  --r-sm:8px;--r-md:14px;--r-lg:22px;--r-xl:32px;
+  --sh-sm:0 2px 14px rgba(8,17,31,.08);
+  --sh-md:0 8px 36px rgba(8,17,31,.13);
+  --sh-lg:0 24px 64px rgba(8,17,31,.18);
+  --ease:cubic-bezier(.4,0,.2,1);
+}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:'Outfit',sans-serif;background:var(--white);color:var(--ink);line-height:1.6;overflow-x:hidden}
+h1,h2,h3,h4{font-family:'Outfit',sans-serif;line-height:1.15;letter-spacing:-.02em}
+p{color:var(--muted)}
+a{text-decoration:none;color:inherit}
+img{max-width:100%;display:block}
+button{font-family:'Outfit',sans-serif;cursor:pointer}
+
+/* ── LAYOUT ── */
+.wrap{width:100%;max-width:1140px;margin:0 auto;padding:0 20px}
+@media(min-width:600px){.wrap{padding:0 32px}}
+@media(min-width:1000px){.wrap{padding:0 40px}}
+
+/* ── BUTTONS ── */
+.btn{display:inline-flex;align-items:center;gap:8px;font-weight:700;font-size:.9rem;letter-spacing:.01em;border:none;border-radius:var(--r-sm);padding:13px 24px;transition:all .28s var(--ease);cursor:pointer;white-space:nowrap}
+.btn-blue{background:var(--blue);color:#fff}
+.btn-blue:hover{background:var(--blue2);transform:translateY(-2px);box-shadow:0 10px 28px rgba(18,82,163,.35)}
+.btn-ghost{background:transparent;color:var(--ink);border:1.5px solid var(--border)}
+.btn-ghost:hover{border-color:var(--blue);color:var(--blue);transform:translateY(-2px)}
+.btn-white{background:#fff;color:var(--ink)}
+.btn-white:hover{background:var(--ice);transform:translateY(-2px)}
+.btn-lg{padding:16px 32px;font-size:1rem;border-radius:var(--r-md)}
+.btn svg{width:18px;height:18px;flex-shrink:0}
+
+/* ── SECTION LABELS ── */
+.chip{display:inline-flex;align-items:center;gap:6px;background:rgba(18,82,163,.08);border:1px solid rgba(18,82,163,.18);color:var(--blue);padding:5px 14px;border-radius:100px;font-size:.72rem;font-weight:700;letter-spacing:.09em;text-transform:uppercase;margin-bottom:18px}
+.chip.light{background:rgba(255,255,255,.1);border-color:rgba(255,255,255,.2);color:rgba(255,255,255,.8)}
+.chip.teal{background:rgba(0,180,216,.1);border-color:rgba(0,180,216,.25);color:var(--cyan)}
+.section-h{font-size:clamp(1.75rem,4.5vw,2.8rem);font-weight:800;color:var(--ink);margin-bottom:14px}
+.section-h.white{color:#fff}
+.section-p{font-size:.95rem;line-height:1.75;max-width:560px}
+.section-p.white{color:rgba(255,255,255,.6)}
+.tc{text-align:center}.tc .section-p{margin:0 auto}
+section{padding:80px 0}
+@media(min-width:768px){section{padding:110px 0}}
+
+/* ════════════════════════════════
+   HEADER
+════════════════════════════════ */
+#hdr{position:fixed;inset:0 0 auto;z-index:900;transition:background .35s var(--ease),box-shadow .35s var(--ease)}
+#hdr.solid{background:rgba(8,17,31,.96);backdrop-filter:blur(18px);box-shadow:0 1px 0 rgba(255,255,255,.06)}
+.hdr-inner{height:68px;display:flex;align-items:center;justify-content:space-between;gap:16px}
+.logo{display:flex;align-items:center;gap:10px;flex-shrink:0}
+.logo-ico{width:36px;height:36px;border-radius:9px;background:linear-gradient(135deg,var(--blue),var(--cyan));display:flex;align-items:center;justify-content:center}
+.logo-ico svg{width:20px;height:20px;stroke:#fff;fill:none;stroke-width:2.5}
+.logo-txt{font-weight:800;font-size:1.05rem;color:#fff;letter-spacing:-.025em}
+.logo-txt em{color:var(--cyan);font-style:normal}
+.desk-nav{display:none}
+@media(min-width:900px){
+  .desk-nav{display:flex;align-items:center;gap:4px}
+  .desk-nav a{font-size:.85rem;font-weight:600;color:rgba(255,255,255,.65);padding:8px 13px;border-radius:6px;transition:all .2s}
+  .desk-nav a:hover{color:#fff;background:rgba(255,255,255,.08)}
+  .desk-nav .cta{background:var(--blue);color:#fff;margin-left:8px;padding:9px 20px}
+  .desk-nav .cta:hover{background:var(--blue2)}
+}
+.hdr-right{display:flex;align-items:center;gap:10px}
+.dark-tog{width:36px;height:20px;background:rgba(255,255,255,.12);border-radius:100px;border:none;position:relative;cursor:pointer;transition:background .25s}
+.dark-tog::after{content:'';position:absolute;width:14px;height:14px;top:3px;left:3px;border-radius:50%;background:#fff;transition:left .25s}
+body.dm .dark-tog{background:var(--blue)}
+body.dm .dark-tog::after{left:19px}
+.ham{display:flex;flex-direction:column;gap:5px;background:none;border:none;padding:6px;cursor:pointer}
+.ham span{width:22px;height:2px;background:#fff;border-radius:2px;transition:all .25s}
+.ham.open span:nth-child(1){transform:rotate(45deg) translate(5px,5px)}
+.ham.open span:nth-child(2){opacity:0}
+.ham.open span:nth-child(3){transform:rotate(-45deg) translate(5px,-5px)}
+@media(min-width:900px){.ham{display:none}}
+
+/* Mobile Nav */
+#mob-nav{display:none;position:fixed;inset:68px 0 0;background:rgba(8,17,31,.98);backdrop-filter:blur(20px);z-index:850;padding:24px 20px;overflow-y:auto}
+#mob-nav.open{display:block}
+#mob-nav a{display:block;font-size:1.05rem;font-weight:600;color:rgba(255,255,255,.75);padding:14px 0;border-bottom:1px solid rgba(255,255,255,.06)}
+#mob-nav .mob-cta{display:block;margin-top:20px;background:var(--blue);color:#fff;text-align:center;border-radius:10px;padding:16px;font-size:1.05rem;font-weight:700;border-bottom:none}
+
+/* ════════════════════════════════
+   HERO
+════════════════════════════════ */
+#hero{min-height:100svh;background:var(--ink);display:flex;align-items:center;padding-top:68px;position:relative;overflow:hidden}
+
+/* animated grid */
+.hero-grid{position:absolute;inset:0;background-image:
+  linear-gradient(rgba(18,82,163,.07) 1px,transparent 1px),
+  linear-gradient(90deg,rgba(18,82,163,.07) 1px,transparent 1px);
+  background-size:48px 48px;animation:gridDrift 20s linear infinite}
+@keyframes gridDrift{0%{background-position:0 0}100%{background-position:48px 48px}}
+
+/* orbs */
+.orb{position:absolute;border-radius:50%;filter:blur(80px);pointer-events:none}
+.orb1{width:420px;height:420px;background:rgba(18,82,163,.22);top:-120px;right:-80px;animation:orbPulse 8s ease-in-out infinite}
+.orb2{width:320px;height:320px;background:rgba(0,180,216,.12);bottom:-80px;left:-60px;animation:orbPulse 10s ease-in-out infinite reverse}
+@keyframes orbPulse{0%,100%{transform:scale(1)}50%{transform:scale(1.15)}}
+
+.hero-inner{position:relative;z-index:2;width:100%;display:flex;flex-direction:column;gap:48px;padding:48px 0 64px}
+@media(min-width:900px){.hero-inner{flex-direction:row;align-items:center;gap:60px}}
+
+.hero-copy{flex:1}
+
+/* ── STAGGERED HERO TEXT ANIMATIONS ── */
+.hero-badge{display:inline-flex;align-items:center;gap:8px;background:rgba(0,180,216,.12);border:1px solid rgba(0,180,216,.3);color:var(--cyan);padding:8px 16px;border-radius:100px;font-size:.75rem;font-weight:700;letter-spacing:.07em;text-transform:uppercase;margin-bottom:28px;opacity:0;animation:slideUp .7s var(--ease) .2s forwards}
+.hero-badge::before{content:'';width:7px;height:7px;border-radius:50%;background:var(--cyan);animation:blink 2s infinite}
+@keyframes blink{0%,100%{opacity:1}50%{opacity:.3}}
+
+.hero-h{font-size:clamp(2.1rem,6vw,3.9rem);font-weight:900;color:#fff;line-height:1.08;letter-spacing:-.035em;margin-bottom:22px;opacity:0;animation:slideUp .8s var(--ease) .35s forwards}
+.hero-h .accent{color:var(--cyan);position:relative;display:inline-block}
+.hero-h .accent::after{content:'';position:absolute;left:0;bottom:-4px;width:0;height:3px;background:linear-gradient(90deg,var(--cyan),var(--blue2));border-radius:2px;animation:lineGrow .9s var(--ease) 1.2s forwards}
+@keyframes lineGrow{to{width:100%}}
+
+.hero-sub{font-size:1rem;color:rgba(255,255,255,.55);line-height:1.75;max-width:520px;margin-bottom:36px;opacity:0;animation:slideUp .8s var(--ease) .5s forwards}
+
+.hero-btns{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:52px;opacity:0;animation:slideUp .8s var(--ease) .65s forwards}
+
+.hero-stats{display:flex;flex-wrap:wrap;gap:28px;opacity:0;animation:slideUp .8s var(--ease) .8s forwards}
+.hstat{display:flex;flex-direction:column}
+.hstat-n{font-size:1.9rem;font-weight:900;color:#fff;line-height:1;letter-spacing:-.04em}
+.hstat-n span{color:var(--cyan)}
+.hstat-l{font-size:.72rem;color:rgba(255,255,255,.38);text-transform:uppercase;letter-spacing:.07em;margin-top:4px;font-weight:600}
+.hstat-div{width:1px;height:44px;background:rgba(255,255,255,.1);align-self:center}
+
+@keyframes slideUp{from{opacity:0;transform:translateY(28px)}to{opacity:1;transform:translateY(0)}}
+
+/* hero card stack */
+.hero-cards{flex-shrink:0;width:100%;max-width:380px;display:flex;flex-direction:column;gap:14px;opacity:0;animation:slideUp .9s var(--ease) 1s forwards}
+@media(min-width:900px){.hero-cards{width:340px}}
+
+.rc{background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.1);backdrop-filter:blur(16px);border-radius:16px;padding:18px 20px;animation:floatCard 5s ease-in-out infinite}
+.rc:nth-child(2){animation-delay:1.8s;margin-left:20px}
+.rc:nth-child(3){animation-delay:.9s}
+@keyframes floatCard{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}
+.rc-top{display:flex;align-items:center;gap:10px;margin-bottom:10px}
+.rc-av{width:34px;height:34px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:.8rem;color:#fff;flex-shrink:0}
+.rc-nm{font-size:.82rem;font-weight:700;color:#fff}
+.rc-bz{font-size:.72rem;color:rgba(255,255,255,.38)}
+.rc-stars{color:#FBBF24;font-size:.78rem;letter-spacing:1.5px;margin-bottom:6px}
+.rc-txt{font-size:.78rem;color:rgba(255,255,255,.5);line-height:1.5}
+.rc-g{display:flex;align-items:center;gap:5px;margin-top:8px}
+.rc-g-dot{width:13px;height:13px;border-radius:50%;background:conic-gradient(#4285F4 0 90deg,#34A853 90deg 180deg,#FBBC05 180deg 270deg,#EA4335 270deg)}
+.rc-g-lbl{font-size:.68rem;color:rgba(255,255,255,.28);font-weight:500}
+
+/* ════════════════════════════════
+   METRICS BAND
+════════════════════════════════ */
+#metrics-band{background:var(--ink2);padding:56px 0}
+.mb-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:1px;background:rgba(255,255,255,.05);border-radius:18px;overflow:hidden}
+@media(min-width:700px){.mb-grid{grid-template-columns:repeat(4,1fr)}}
+.mb-item{background:var(--ink2);padding:32px 24px;text-align:center;position:relative;overflow:hidden}
+.mb-item::before{content:'';position:absolute;top:0;left:0;right:0;height:2px;background:linear-gradient(90deg,var(--blue),var(--cyan));transform:scaleX(0);transform-origin:left;transition:transform .5s var(--ease)}
+.mb-item:hover::before,.mb-item.lit::before{transform:scaleX(1)}
+.mb-n{font-size:2.4rem;font-weight:900;color:#fff;letter-spacing:-.04em;line-height:1}
+.mb-n span{color:var(--cyan)}
+.mb-l{font-size:.72rem;color:rgba(255,255,255,.35);text-transform:uppercase;letter-spacing:.08em;margin-top:6px;font-weight:600}
+
+/* ════════════════════════════════
+   WHY (5 cards — no mobile-first card)
+════════════════════════════════ */
+#why{background:var(--ice)}
+.why-grid{display:grid;grid-template-columns:1fr;gap:18px;margin-top:52px}
+@media(min-width:540px){.why-grid{grid-template-columns:repeat(2,1fr)}}
+@media(min-width:900px){.why-grid{grid-template-columns:repeat(3,1fr)}}
+
+.wc{background:#fff;border:1px solid var(--border);border-radius:var(--r-lg);padding:28px 26px;transition:all .3s var(--ease);position:relative;overflow:hidden}
+.wc::after{content:'';position:absolute;bottom:0;left:0;right:0;height:3px;background:linear-gradient(90deg,var(--blue),var(--cyan));transform:scaleX(0);transform-origin:left;transition:transform .35s var(--ease)}
+.wc:hover{transform:translateY(-5px);box-shadow:var(--sh-lg);border-color:transparent}
+.wc:hover::after{transform:scaleX(1)}
+.wc-ico{width:50px;height:50px;border-radius:12px;background:linear-gradient(135deg,rgba(18,82,163,.1),rgba(0,180,216,.1));display:flex;align-items:center;justify-content:center;font-size:1.35rem;margin-bottom:18px}
+.wc-h{font-size:1rem;font-weight:700;color:var(--ink);margin-bottom:8px}
+.wc-p{font-size:.845rem;color:var(--muted);line-height:1.65}
+
+/* ════════════════════════════════
+   SERVICES
+════════════════════════════════ */
+#services{background:#fff}
+.svc-grid{display:grid;grid-template-columns:1fr;gap:20px;margin-top:52px}
+@media(min-width:700px){.svc-grid{grid-template-columns:repeat(2,1fr)}}
+
+.sc{background:var(--ice);border:1px solid var(--border);border-radius:var(--r-lg);padding:32px 28px;transition:all .3s var(--ease);position:relative;overflow:hidden}
+.sc::before{content:attr(data-n);position:absolute;top:12px;right:20px;font-size:4rem;font-weight:900;color:rgba(18,82,163,.05);line-height:1;letter-spacing:-.05em}
+.sc:hover{transform:translateY(-4px);box-shadow:var(--sh-lg);background:#fff;border-color:rgba(18,82,163,.15)}
+.sc-ico{font-size:2rem;margin-bottom:14px}
+.sc-h{font-size:1.15rem;font-weight:800;color:var(--ink);margin-bottom:10px;letter-spacing:-.025em}
+.sc-p{font-size:.865rem;color:var(--muted);line-height:1.7;margin-bottom:18px}
+.sc-list{list-style:none;margin-bottom:22px}
+.sc-list li{font-size:.82rem;color:var(--muted);padding:5px 0;display:flex;align-items:center;gap:9px;border-bottom:1px solid var(--border)}
+.sc-list li:last-child{border-bottom:none}
+.sc-list li::before{content:'';width:5px;height:5px;border-radius:50%;background:var(--cyan);flex-shrink:0}
+.sc-link{display:inline-flex;align-items:center;gap:6px;font-size:.82rem;font-weight:700;color:var(--blue);transition:gap .25s,color .25s}
+.sc-link:hover{gap:10px;color:var(--cyan)}
+.sc-link svg{width:15px;height:15px;stroke:currentColor;fill:none;stroke-width:2.5}
+
+/* ════════════════════════════════
+   RESULTS
+════════════════════════════════ */
+#results{background:var(--ice)}
+.res-inner{display:grid;grid-template-columns:1fr;gap:48px;margin-top:52px;align-items:center}
+@media(min-width:860px){.res-inner{grid-template-columns:1fr 1fr;gap:64px}}
+
+.ba-card{background:#fff;border:1px solid var(--border);border-radius:var(--r-lg);padding:28px}
+.ba-tabs{display:flex;gap:8px;margin-bottom:22px}
+.ba-tab{padding:7px 18px;border-radius:6px;font-size:.8rem;font-weight:700;cursor:pointer;border:1.5px solid var(--border);background:#fff;color:var(--muted);transition:all .2s}
+.ba-tab.on{background:var(--blue);color:#fff;border-color:var(--blue)}
+.bar-grp{margin-bottom:18px}
+.bar-lbl{display:flex;justify-content:space-between;font-size:.78rem;font-weight:600;color:var(--muted);margin-bottom:7px}
+.bar-val{color:var(--ink);font-weight:700}
+.bar-track{height:9px;background:rgba(18,82,163,.07);border-radius:100px;overflow:hidden}
+.bar-fill{height:100%;border-radius:100px;transition:width .8s var(--ease),background .4s}
+
+.res-pts{display:flex;flex-direction:column;gap:18px}
+.rp{display:flex;gap:16px;align-items:flex-start;background:#fff;border:1px solid var(--border);border-radius:var(--r-md);padding:20px;transition:all .25s}
+.rp:hover{box-shadow:var(--sh-md);transform:translateX(4px)}
+.rp-ico{width:46px;height:46px;border-radius:11px;display:flex;align-items:center;justify-content:center;font-size:1.25rem;flex-shrink:0}
+.rp-ico.b{background:rgba(18,82,163,.1)}
+.rp-ico.c{background:rgba(0,180,216,.1)}
+.rp-ico.g{background:rgba(212,146,10,.1)}
+.rp-h{font-size:.9rem;font-weight:700;color:var(--ink);margin-bottom:3px}
+.rp-p{font-size:.8rem;color:var(--muted);line-height:1.55}
+.rp-d{font-size:.78rem;font-weight:700;color:#0aab7c;margin-top:5px}
+
+/* ════════════════════════════════
+   AREAS
+════════════════════════════════ */
+#areas{background:#fff}
+.area-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin-top:52px}
+@media(min-width:700px){.area-grid{grid-template-columns:repeat(4,1fr)}}
+
+.ac{background:var(--ice);border:1.5px solid var(--border);border-radius:var(--r-lg);padding:24px 18px;text-align:center;cursor:pointer;transition:all .3s var(--ease)}
+.ac.on,.ac:hover{border-color:var(--blue);background:linear-gradient(160deg,rgba(18,82,163,.05),rgba(0,180,216,.04));box-shadow:var(--sh-md);transform:translateY(-3px)}
+.ac-ico{font-size:1.8rem;margin-bottom:10px}
+.ac-nm{font-size:.95rem;font-weight:800;color:var(--ink);margin-bottom:4px}
+.ac-dist{font-size:.72rem;color:var(--muted2);margin-bottom:12px}
+.ac-svcs{display:none;text-align:left;font-size:.77rem;color:var(--muted);line-height:1.7;padding-top:10px;border-top:1px solid var(--border)}
+.ac.on .ac-svcs{display:block}
+.ac-tag{display:inline-block;background:rgba(18,82,163,.08);color:var(--blue);border-radius:4px;padding:2px 7px;font-size:.68rem;font-weight:700;margin:2px 2px 2px 0}
+
+/* ════════════════════════════════
+   TESTIMONIALS
+════════════════════════════════ */
+#testimonials{background:var(--ice)}
+.tg{display:grid;grid-template-columns:1fr;gap:18px;margin-top:52px}
+@media(min-width:640px){.tg{grid-template-columns:repeat(2,1fr)}}
+@media(min-width:900px){.tg{grid-template-columns:repeat(3,1fr)}}
+
+.tc-card{background:#fff;border:1px solid var(--border);border-radius:var(--r-lg);padding:26px;transition:all .3s var(--ease)}
+.tc-card:hover{transform:translateY(-4px);box-shadow:var(--sh-lg);border-color:rgba(18,82,163,.15)}
+.tc-stars{color:#F59E0B;font-size:.95rem;letter-spacing:2px;margin-bottom:13px}
+.tc-txt{font-size:.875rem;color:var(--muted);line-height:1.72;margin-bottom:20px;font-style:italic}
+.tc-foot{display:flex;align-items:center;gap:12px;padding-top:16px;border-top:1px solid var(--border)}
+.tc-av{width:40px;height:40px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:.85rem;color:#fff;flex-shrink:0}
+.tc-nm{font-size:.84rem;font-weight:700;color:var(--ink)}
+.tc-bz{font-size:.72rem;color:var(--muted2)}
+.tc-ver{font-size:.68rem;color:#4285F4;font-weight:700;margin-top:2px}
+
+/* ════════════════════════════════
+   PROCESS
+════════════════════════════════ */
+#process{background:var(--ink);position:relative;overflow:hidden}
+.proc-orb{position:absolute;width:500px;height:500px;border-radius:50%;background:radial-gradient(circle,rgba(18,82,163,.18),transparent 70%);top:-180px;right:-150px;pointer-events:none}
+
+.proc-steps{display:flex;flex-direction:column;gap:0;margin-top:52px;position:relative}
+.proc-steps::before{content:'';position:absolute;left:27px;top:0;bottom:0;width:1px;background:linear-gradient(to bottom,rgba(18,82,163,.5),rgba(0,180,216,.5));z-index:0}
+@media(min-width:760px){
+  .proc-steps{flex-direction:row;gap:0}
+  .proc-steps::before{top:38px;left:0;right:0;bottom:auto;width:auto;height:1px;background:linear-gradient(to right,rgba(18,82,163,.5),rgba(0,180,216,.5))}
+}
+
+.ps{display:flex;gap:20px;align-items:flex-start;padding:0 0 40px 0;position:relative;z-index:1}
+@media(min-width:760px){
+  .ps{flex-direction:column;align-items:center;text-align:center;flex:1;padding:0 12px}
+}
+.ps-num{width:56px;height:56px;border-radius:50%;background:var(--ink2);border:2px solid rgba(18,82,163,.4);display:flex;align-items:center;justify-content:center;font-size:1.3rem;flex-shrink:0;transition:all .35s;position:relative;z-index:2}
+.ps:hover .ps-num{background:var(--blue);border-color:var(--blue);transform:scale(1.1)}
+.ps-body{}
+.ps-h{font-size:.95rem;font-weight:700;color:#fff;margin-bottom:6px;margin-top:6px}
+@media(min-width:760px){.ps-h{margin-top:16px}}
+.ps-p{font-size:.8rem;color:rgba(255,255,255,.4);line-height:1.6}
+
+/* ════════════════════════════════
+   LEAD / CTA
+════════════════════════════════ */
+#lead{background:var(--ice)}
+.lead-wrap{display:grid;grid-template-columns:1fr;gap:52px;margin-top:0;align-items:center}
+@media(min-width:860px){.lead-wrap{grid-template-columns:1fr 1.1fr}}
+
+.lead-l .section-p{margin-bottom:28px}
+.lead-perks{display:flex;flex-direction:column;gap:12px}
+.lperk{display:flex;align-items:center;gap:12px;font-size:.875rem;color:var(--muted);font-weight:500}
+.lperk-ico{width:28px;height:28px;border-radius:7px;background:rgba(18,82,163,.1);display:flex;align-items:center;justify-content:center;font-size:.85rem;flex-shrink:0}
+
+.form-box{background:#fff;border:1px solid var(--border);border-radius:var(--r-xl);padding:32px 28px;box-shadow:var(--sh-md)}
+@media(min-width:480px){.form-box{padding:40px 36px}}
+.form-h{font-size:1.2rem;font-weight:800;color:var(--ink);margin-bottom:24px;letter-spacing:-.025em}
+.fg{margin-bottom:14px}
+.fg label{display:block;font-size:.72rem;font-weight:700;color:var(--muted);margin-bottom:6px;letter-spacing:.05em;text-transform:uppercase}
+.fg input,.fg select,.fg textarea{width:100%;padding:11px 14px;border:1.5px solid var(--border);border-radius:var(--r-sm);font-size:.9rem;color:var(--ink);background:var(--ice);font-family:'Outfit',sans-serif;transition:all .2s;outline:none;-webkit-appearance:none}
+.fg input:focus,.fg select:focus,.fg textarea:focus{border-color:var(--blue);background:#fff;box-shadow:0 0 0 3px rgba(18,82,163,.1)}
+.fg textarea{resize:vertical;height:88px}
+.fg-row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+@media(max-width:480px){.fg-row{grid-template-columns:1fr}}
+.submit-btn{width:100%;padding:15px;background:linear-gradient(135deg,var(--blue),var(--blue2));color:#fff;border:none;border-radius:var(--r-md);font-size:1rem;font-weight:800;letter-spacing:.01em;cursor:pointer;font-family:'Outfit',sans-serif;transition:all .3s;margin-top:6px}
+.submit-btn:hover{transform:translateY(-2px);box-shadow:0 12px 32px rgba(18,82,163,.38)}
+.form-note{font-size:.7rem;color:var(--muted2);text-align:center;margin-top:12px}
+
+/* ════════════════════════════════
+   FAQ
+════════════════════════════════ */
+#faq{background:#fff}
+.faq-list{max-width:720px;margin:48px auto 0}
+.fi{border:1px solid var(--border);border-radius:var(--r-md);margin-bottom:10px;overflow:hidden;transition:all .25s}
+.fi.open{border-color:rgba(18,82,163,.25);box-shadow:var(--sh-sm)}
+.fiq{display:flex;justify-content:space-between;align-items:center;padding:18px 22px;cursor:pointer;font-size:.9rem;font-weight:700;color:var(--ink);gap:12px}
+.fiq svg{width:18px;height:18px;stroke:var(--blue);fill:none;stroke-width:2.5;flex-shrink:0;transition:transform .3s}
+.fi.open .fiq svg{transform:rotate(180deg)}
+.fia{display:none;padding:0 22px 18px;font-size:.855rem;color:var(--muted);line-height:1.75}
+.fi.open .fia{display:block}
+
+/* ════════════════════════════════
+   FOOTER
+════════════════════════════════ */
+footer{background:var(--ink);padding:72px 0 0}
+.ft-grid{display:grid;grid-template-columns:1fr;gap:40px;padding-bottom:52px;border-bottom:1px solid rgba(255,255,255,.07)}
+@media(min-width:600px){.ft-grid{grid-template-columns:1fr 1fr}}
+@media(min-width:900px){.ft-grid{grid-template-columns:2fr 1fr 1fr 1.4fr}}
+
+.ft-brand .logo{margin-bottom:14px}
+.ft-desc{font-size:.845rem;color:rgba(255,255,255,.38);line-height:1.7;max-width:270px;margin-bottom:22px}
+.ft-soc{display:flex;gap:8px}
+.soc-btn{width:36px;height:36px;border-radius:8px;background:rgba(255,255,255,.06);display:flex;align-items:center;justify-content:center;font-size:.9rem;border:1px solid rgba(255,255,255,.07);transition:all .25s}
+.soc-btn:hover{background:var(--blue);border-color:var(--blue);transform:translateY(-2px)}
+.ft-col h5{font-size:.68rem;font-weight:700;color:rgba(255,255,255,.28);letter-spacing:.1em;text-transform:uppercase;margin-bottom:18px}
+.ft-col ul{list-style:none}
+.ft-col ul li{margin-bottom:10px}
+.ft-col ul li a{font-size:.845rem;color:rgba(255,255,255,.48);transition:color .2s}
+.ft-col ul li a:hover{color:var(--cyan)}
+.ft-contact{display:flex;flex-direction:column;gap:11px}
+.fci{display:flex;align-items:center;gap:10px;font-size:.845rem;color:rgba(255,255,255,.48)}
+.fci-ico{width:28px;height:28px;border-radius:6px;background:rgba(18,82,163,.25);display:flex;align-items:center;justify-content:center;font-size:.8rem;flex-shrink:0}
+.ft-btm{display:flex;flex-direction:column;gap:8px;padding:22px 0;font-size:.75rem;color:rgba(255,255,255,.25);text-align:center}
+@media(min-width:600px){.ft-btm{flex-direction:row;justify-content:space-between;text-align:left}}
+.ft-btm a{color:rgba(255,255,255,.25);transition:color .2s}
+.ft-btm a:hover{color:rgba(255,255,255,.65)}
+
+/* ════════════════════════════════
+   FLOATING ELEMENTS
+════════════════════════════════ */
+.wa-wrap{position:fixed;bottom:24px;right:20px;z-index:800;display:flex;flex-direction:column;align-items:flex-end;gap:10px}
+@media(min-width:600px){.wa-wrap{bottom:32px;right:28px}}
+.wa-tip{background:var(--ink);color:#fff;font-size:.75rem;font-weight:600;padding:7px 13px;border-radius:7px;white-space:nowrap;opacity:0;transform:translateX(6px);transition:all .25s;pointer-events:none}
+.wa-wrap:hover .wa-tip{opacity:1;transform:translateX(0)}
+.wa-btn{width:54px;height:54px;border-radius:50%;background:#25D366;display:flex;align-items:center;justify-content:center;box-shadow:0 6px 22px rgba(37,211,102,.35);transition:all .3s;cursor:pointer;border:none}
+.wa-btn:hover{transform:scale(1.1);box-shadow:0 10px 30px rgba(37,211,102,.45)}
+.wa-btn svg{width:26px;height:26px;fill:#fff}
+
+/* mobile sticky bar */
+.mob-bar{display:flex;position:fixed;bottom:0;left:0;right:0;z-index:700;padding:10px 16px;background:#fff;border-top:1px solid var(--border);box-shadow:0 -4px 20px rgba(0,0,0,.07);gap:10px}
+.mob-bar .btn{flex:1;justify-content:center;font-size:.875rem}
+@media(min-width:900px){.mob-bar{display:none}}
+
+/* ════════════════════════════════
+   SCROLL ANIMATIONS
+════════════════════════════════ */
+.reveal{opacity:0;transform:translateY(32px);transition:opacity .75s var(--ease),transform .75s var(--ease)}
+.reveal.delay-1{transition-delay:.1s}
+.reveal.delay-2{transition-delay:.2s}
+.reveal.delay-3{transition-delay:.3s}
+.reveal.delay-4{transition-delay:.4s}
+.reveal.visible{opacity:1;transform:translateY(0)}
+
+.reveal-l{opacity:0;transform:translateX(-28px);transition:opacity .7s var(--ease),transform .7s var(--ease)}
+.reveal-l.visible{opacity:1;transform:translateX(0)}
+
+.reveal-r{opacity:0;transform:translateX(28px);transition:opacity .7s var(--ease),transform .7s var(--ease)}
+.reveal-r.visible{opacity:1;transform:translateX(0)}
+
+/* ════════════════════════════════
+   DARK MODE
+════════════════════════════════ */
+body.dm{--ice:#111C2D;--white:#0E1826;--border:rgba(255,255,255,.08);--muted:#7A95B2;--muted2:#506480}
+body.dm .wc,body.dm .sc,body.dm .tc-card,body.dm .rp,body.dm .ba-card,body.dm .fi,body.dm .form-box,body.dm .ac,body.dm .mob-bar{background:#152236;border-color:rgba(255,255,255,.07)}
+body.dm .wc-h,body.dm .sc-h,body.dm .rp-h,body.dm .fiq,body.dm .form-h,body.dm .ac-nm{color:#E8F0F8}
+body.dm .fg input,body.dm .fg select,body.dm .fg textarea{background:#0E1826;color:#E8F0F8;border-color:rgba(255,255,255,.1)}
+body.dm .section-h{color:#E8F0F8}
+body.dm #faq,body.dm #services,body.dm #areas{background:#0E1826}
+body.dm .ac{background:#152236}
+
+/* ════════════════════════════════
+   UTILITY
+════════════════════════════════ */
+@media(max-width:899px){body{padding-bottom:72px}}
+</style>
+</head>
+<body>
+
+<!-- ══ HEADER ══ -->
+<header id="hdr">
+<div class="wrap">
+<div class="hdr-inner">
+  <a href="#" class="logo">
+    <div class="logo-ico">
+      <svg viewBox="0 0 24 24"><polyline points="2,18 7,10 11,14 15,7 19,12"/><circle cx="19" cy="5" r="2" fill="white" stroke="none"/></svg>
+    </div>
+    <span class="logo-txt">Signal<em>Rank</em> Digital</span>
+  </a>
+  <nav class="desk-nav">
+    <a href="#why">Why Us</a>
+    <a href="#services">Services</a>
+    <a href="#results">Results</a>
+    <a href="#areas">Coverage</a>
+    <a href="#testimonials">Reviews</a>
+    <a href="#faq">FAQ</a>
+    <button class="dark-tog" id="dmBtn" aria-label="Toggle dark mode"></button>
+    <a href="#lead" class="cta">Free Consultation</a>
+  </nav>
+  <div class="hdr-right">
+    <button class="dark-tog" id="dmBtn2" aria-label="Toggle dark mode" style="display:none"></button>
+    <button class="ham" id="hamBtn" aria-label="Menu"><span></span><span></span><span></span></button>
+  </div>
+</div>
+</div>
+</header>
+
+<div id="mob-nav">
+  <a href="#why" class="mob-lnk">Why Choose Us</a>
+  <a href="#services" class="mob-lnk">Services</a>
+  <a href="#results" class="mob-lnk">Results</a>
+  <a href="#areas" class="mob-lnk">Areas We Serve</a>
+  <a href="#testimonials" class="mob-lnk">Client Reviews</a>
+  <a href="#process" class="mob-lnk">Our Process</a>
+  <a href="#faq" class="mob-lnk">FAQ</a>
+  <a href="#lead" class="mob-cta">Get Free Consultation →</a>
+</div>
+
+<!-- ══ HERO ══ -->
+<section id="hero">
+  <div class="hero-grid"></div>
+  <div class="orb orb1"></div>
+  <div class="orb orb2"></div>
+  <div class="wrap">
+  <div class="hero-inner">
+
+    <div class="hero-copy">
+      <div class="hero-badge">📍 Gujrat, Pakistan's Local SEO Specialists</div>
+      <h1 class="hero-h">
+        Rank Higher on Google.<br>
+        <span class="accent">Grow Your Business</span><br>
+        Attract More Customers.
+      </h1>
+      <p class="hero-sub">Helping businesses in Gujrat, Kharian, Wazirabad &amp; Jhelum dominate Google Search and Maps — with technical precision and proven local SEO strategy.</p>
+      <div class="hero-btns">
+        <a href="#lead" class="btn btn-blue btn-lg">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.81 19.79 19.79 0 01.1 1.22 2 2 0 012.1 0h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L6.09 7.91A16 16 0 0016 17.91l1.27-1.27a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 18h.92z"/></svg>
+          Free Consultation
+        </a>
+        <a href="#services" class="btn btn-ghost btn-lg" style="color:rgba(255,255,255,.7);border-color:rgba(255,255,255,.2)">
+          View Services
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M7 17L16.2 7.8M17 17V7H7"/></svg>
+        </a>
+      </div>
+      <div class="hero-stats">
+        <div class="hstat"><div class="hstat-n" id="h1">0<span>+</span></div><div class="hstat-l">Businesses Served</div></div>
+        <div class="hstat-div"></div>
+        <div class="hstat"><div class="hstat-n" id="h2">0<span>%</span></div><div class="hstat-l">Avg Visibility Increase</div></div>
+        <div class="hstat-div"></div>
+        <div class="hstat"><div class="hstat-n" id="h3">0<span>+</span></div><div class="hstat-l">Cities Covered</div></div>
+      </div>
+    </div>
+
+    <div class="hero-cards">
+      <div class="rc">
+        <div class="rc-top">
+          <div class="rc-av" style="background:linear-gradient(135deg,#1252A3,#1A68CC)">AK</div>
+          <div><div class="rc-nm">Ahmed Khan</div><div class="rc-bz">Restaurant Owner · Gujrat</div></div>
+        </div>
+        <div class="rc-stars">★★★★★</div>
+        <div class="rc-txt">"Our Google calls tripled in just 6 weeks. Complete transformation in local visibility."</div>
+        <div class="rc-g"><div class="rc-g-dot"></div><span class="rc-g-lbl">Google Review · Verified</span></div>
+      </div>
+      <div class="rc">
+        <div class="rc-top">
+          <div class="rc-av" style="background:linear-gradient(135deg,#00897B,#00ACC1)">FA</div>
+          <div><div class="rc-nm">Dr. Fatima Ali</div><div class="rc-bz">Medical Clinic · Kharian</div></div>
+        </div>
+        <div class="rc-stars">★★★★★</div>
+        <div class="rc-txt">"Ranked #1 on Google Maps in under 8 weeks. Every local business needs this."</div>
+        <div class="rc-g"><div class="rc-g-dot"></div><span class="rc-g-lbl">Google Review · Verified</span></div>
+      </div>
+      <div class="rc">
+        <div class="rc-top">
+          <div class="rc-av" style="background:linear-gradient(135deg,#C8961E,#F5B731)">MR</div>
+          <div><div class="rc-nm">M. Rauf</div><div class="rc-bz">Auto Dealer · Jhelum</div></div>
+        </div>
+        <div class="rc-stars">★★★★★</div>
+        <div class="rc-txt">"Website visits up 220% in 3 months. The results speak for themselves."</div>
+        <div class="rc-g"><div class="rc-g-dot"></div><span class="rc-g-lbl">Google Review · Verified</span></div>
+      </div>
+    </div>
+
+  </div>
+  </div>
+</section>
+
+<!-- ══ METRICS BAND ══ -->
+<div id="metrics-band">
+<div class="wrap">
+  <div class="mb-grid">
+    <div class="mb-item reveal"><div class="mb-n"><span id="m1">0</span>%</div><div class="mb-l">Average Visibility Growth</div></div>
+    <div class="mb-item reveal delay-1"><div class="mb-n"><span id="m2">0</span>x</div><div class="mb-l">More Google Calls</div></div>
+    <div class="mb-item reveal delay-2"><div class="mb-n"><span id="m3">0</span>%</div><div class="mb-l">Client Retention Rate</div></div>
+    <div class="mb-item reveal delay-3"><div class="mb-n"><span id="m4">0</span>+</div><div class="mb-l">5-Star Reviews Generated</div></div>
+  </div>
+</div>
+</div>
+
+<!-- ══ WHY ══ -->
+<section id="why">
+<div class="wrap">
+  <div class="tc reveal">
+    <div class="chip">Why SignalRank Digital</div>
+    <h2 class="section-h">Built on Engineering Precision.<br>Driven by Local Results.</h2>
+    <p class="section-p">Founded by a Telecommunication Engineer who brings a rigorous, data-first methodology to every campaign — no guesswork, only proven strategy and transparent results.</p>
+  </div>
+  <div class="why-grid">
+    <div class="wc reveal delay-1">
+      <div class="wc-ico">🎯</div>
+      <div class="wc-h">Local SEO Specialists</div>
+      <p class="wc-p">We specialize exclusively in local digital marketing for businesses in Gujrat and the surrounding region — giving you a focused strategic edge over generalist agencies.</p>
+    </div>
+    <div class="wc reveal delay-2">
+      <div class="wc-ico">📍</div>
+      <div class="wc-h">Google Business Profile Experts</div>
+      <p class="wc-p">Certified expertise in Google Business Profile optimization with a track record of ranking local businesses at the top of Google Maps in competitive markets.</p>
+    </div>
+    <div class="wc reveal delay-3">
+      <div class="wc-ico">⚙️</div>
+      <div class="wc-h">Technical Marketing Approach</div>
+      <p class="wc-p">Our telecom engineering foundation means we understand technical SEO at depth — structured data, Core Web Vitals, crawl architecture, and schema implementation.</p>
+    </div>
+    <div class="wc reveal delay-1">
+      <div class="wc-ico">📊</div>
+      <div class="wc-h">Transparent Reporting</div>
+      <p class="wc-p">Monthly performance reports with clear, honest metrics: rankings, calls, website traffic, and direction requests. You always know exactly what your investment returns.</p>
+    </div>
+    <div class="wc reveal delay-2">
+      <div class="wc-ico">🤝</div>
+      <div class="wc-h">Dedicated Personal Support</div>
+      <p class="wc-p">You work directly with the founder — not a junior account manager. Every business receives personalized strategy, individual attention, and prompt, reliable communication.</p>
+    </div>
+  </div>
+</div>
+</section>
+
+<!-- ══ SERVICES ══ -->
+<section id="services">
+<div class="wrap">
+  <div class="reveal">
+    <div class="chip">What We Offer</div>
+    <h2 class="section-h">Services Designed to Get<br>Your Business Found</h2>
+    <p class="section-p">Every service is built around a single objective — ensuring your business ranks higher on Google, gets chosen over competitors, and generates consistent, qualified leads.</p>
+  </div>
+  <div class="svc-grid">
+    <div class="sc reveal delay-1" data-n="01">
+      <div class="sc-ico">📍</div>
+      <h3 class="sc-h">Google Business Profile Optimization</h3>
+      <p class="sc-p">Your Google Business Profile is your most powerful local marketing asset. We optimize every element to maximize visibility in the Local Pack — the 3 listings at the top of Google Maps results.</p>
+      <ul class="sc-list">
+        <li>Complete profile setup and verification</li>
+        <li>Category and attribute optimization</li>
+        <li>Keyword-rich business description writing</li>
+        <li>Photo strategy and Google post schedule</li>
+        <li>Review acquisition and response management</li>
+      </ul>
+      <a href="#lead" class="sc-link">Get Started <svg viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+    </div>
+    <div class="sc reveal delay-2" data-n="02">
+      <div class="sc-ico">🔍</div>
+      <h3 class="sc-h">Local SEO</h3>
+      <p class="sc-p">Rank higher in local Google search results with a comprehensive strategy that builds authority, relevance, and trust for your business across Gujrat and surrounding cities.</p>
+      <ul class="sc-list">
+        <li>Local keyword research and targeting</li>
+        <li>On-page SEO and content optimization</li>
+        <li>Citation building across 50+ directories</li>
+        <li>NAP consistency audit and cleanup</li>
+        <li>Local link acquisition and competitor analysis</li>
+      </ul>
+      <a href="#lead" class="sc-link">Get Started <svg viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+    </div>
+    <div class="sc reveal delay-1" data-n="03">
+      <div class="sc-ico">📱</div>
+      <h3 class="sc-h">Social Media Management</h3>
+      <p class="sc-p">Build a consistent, professional brand presence on Facebook and Instagram. We handle content creation to community management so you can focus on running your business.</p>
+      <ul class="sc-list">
+        <li>Custom content creation and design</li>
+        <li>Strategic posting schedule management</li>
+        <li>Audience engagement and community building</li>
+        <li>Brand voice development and consistency</li>
+        <li>Monthly analytics and performance reporting</li>
+      </ul>
+      <a href="#lead" class="sc-link">Get Started <svg viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+    </div>
+    <div class="sc reveal delay-2" data-n="04">
+      <div class="sc-ico">🔧</div>
+      <h3 class="sc-h">Website SEO Audits</h3>
+      <p class="sc-p">A detailed technical audit identifying every issue preventing your website from ranking — with a clear, prioritized action plan to resolve them systematically and efficiently.</p>
+      <ul class="sc-list">
+        <li>Core Web Vitals and page speed analysis</li>
+        <li>Full technical SEO crawl audit</li>
+        <li>Local schema markup implementation review</li>
+        <li>Mobile usability and accessibility check</li>
+        <li>Actionable, prioritized improvement roadmap</li>
+      </ul>
+      <a href="#lead" class="sc-link">Get Started <svg viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+    </div>
+  </div>
+</div>
+</section>
+
+<!-- ══ RESULTS ══ -->
+<section id="results">
+<div class="wrap">
+  <div class="tc reveal">
+    <div class="chip teal">Proven Results</div>
+    <h2 class="section-h">Real Rankings.<br>Measurable Business Growth.</h2>
+    <p class="section-p">See the concrete difference SignalRank Digital delivers for local businesses across Gujrat, Kharian, Wazirabad, and Jhelum.</p>
+  </div>
+  <div class="res-inner">
+    <div class="reveal-l">
+      <div class="ba-card">
+        <div style="font-size:.72rem;font-weight:700;color:var(--muted2);text-transform:uppercase;letter-spacing:.08em;margin-bottom:16px">Google Business Profile Metrics</div>
+        <div class="ba-tabs">
+          <button class="ba-tab" id="tabB" onclick="showBA('b')">Before</button>
+          <button class="ba-tab on" id="tabA" onclick="showBA('a')">After 90 Days</button>
+        </div>
+        <div class="bar-grp">
+          <div class="bar-lbl"><span>Search Impressions</span><span class="bar-val" id="bv1">4,280</span></div>
+          <div class="bar-track"><div class="bar-fill" id="bf1" style="width:85%;background:linear-gradient(90deg,var(--blue),var(--cyan))"></div></div>
+        </div>
+        <div class="bar-grp">
+          <div class="bar-lbl"><span>Direction Requests</span><span class="bar-val" id="bv2">312</span></div>
+          <div class="bar-track"><div class="bar-fill" id="bf2" style="width:72%;background:linear-gradient(90deg,var(--blue),var(--cyan))"></div></div>
+        </div>
+        <div class="bar-grp">
+          <div class="bar-lbl"><span>Phone Calls</span><span class="bar-val" id="bv3">186</span></div>
+          <div class="bar-track"><div class="bar-fill" id="bf3" style="width:68%;background:linear-gradient(90deg,var(--blue),var(--cyan))"></div></div>
+        </div>
+        <div class="bar-grp">
+          <div class="bar-lbl"><span>Website Clicks</span><span class="bar-val" id="bv4">924</span></div>
+          <div class="bar-track"><div class="bar-fill" id="bf4" style="width:90%;background:linear-gradient(90deg,var(--blue),var(--cyan))"></div></div>
+        </div>
+      </div>
+    </div>
+    <div class="res-pts reveal-r">
+      <div class="rp">
+        <div class="rp-ico b">📈</div>
+        <div><div class="rp-h">Higher Google Maps Visibility</div><div class="rp-p">Businesses consistently appear in the top 3 local pack results for primary service keywords in Gujrat and surrounding areas.</div><div class="rp-d">↑ Average 340% increase in impressions</div></div>
+      </div>
+      <div class="rp">
+        <div class="rp-ico c">📞</div>
+        <div><div class="rp-h">More Direct Customer Calls</div><div class="rp-p">Optimized profiles drive significantly more direct calls from high-intent customers ready to book or purchase.</div><div class="rp-d">↑ Average 3× increase in call volume</div></div>
+      </div>
+      <div class="rp">
+        <div class="rp-ico g">🗺️</div>
+        <div><div class="rp-h">Increased Direction Requests</div><div class="rp-p">Customers actively navigate to your location, driving measurable foot traffic increases for physical businesses.</div><div class="rp-d">↑ Average 2.5× increase in directions</div></div>
+      </div>
+    </div>
+  </div>
+</div>
+</section>
+
+<!-- ══ AREAS ══ -->
+<section id="areas">
+<div class="wrap">
+  <div class="tc reveal">
+    <div class="chip">Service Coverage</div>
+    <h2 class="section-h">Proudly Serving Businesses<br>Across the Region</h2>
+    <p class="section-p">Deep local market knowledge in every city we serve — understanding competitive landscapes, customer behavior, and search trends unique to each area.</p>
+  </div>
+  <div class="area-grid">
+    <div class="ac on reveal delay-1" onclick="toggleAC(this)">
+      <div class="ac-ico">🏙️</div>
+      <div class="ac-nm">Gujrat</div>
+      <div class="ac-dist">Primary Market · HQ</div>
+      <div class="ac-svcs"><span class="ac-tag">GBP Optimization</span><span class="ac-tag">Local SEO</span><span class="ac-tag">Social Media</span><span class="ac-tag">SEO Audit</span><br><br>Our home city. We hold the most comprehensive keyword data and competitive intelligence for Gujrat's business landscape.</div>
+    </div>
+    <div class="ac reveal delay-2" onclick="toggleAC(this)">
+      <div class="ac-ico">🏘️</div>
+      <div class="ac-nm">Kharian</div>
+      <div class="ac-dist">25 km from Gujrat</div>
+      <div class="ac-svcs"><span class="ac-tag">GBP Optimization</span><span class="ac-tag">Local SEO</span><span class="ac-tag">Social Media</span><br><br>Growing commercial hub with strong opportunity to establish dominant Google Maps presence ahead of competitors.</div>
+    </div>
+    <div class="ac reveal delay-3" onclick="toggleAC(this)">
+      <div class="ac-ico">🏢</div>
+      <div class="ac-nm">Wazirabad</div>
+      <div class="ac-dist">45 km from Gujrat</div>
+      <div class="ac-svcs"><span class="ac-tag">GBP Optimization</span><span class="ac-tag">Local SEO</span><span class="ac-tag">Social Media</span><br><br>Industrial and commercial city with high search volume for trade, manufacturing, and service-based businesses.</div>
+    </div>
+    <div class="ac reveal delay-4" onclick="toggleAC(this)">
+      <div class="ac-ico">🌆</div>
+      <div class="ac-nm">Jhelum</div>
+      <div class="ac-dist">80 km from Gujrat</div>
+      <div class="ac-svcs"><span class="ac-tag">GBP Optimization</span><span class="ac-tag">Local SEO</span><span class="ac-tag">Social Media</span><br><br>Rapidly growing digital market with significant first-mover advantage available for businesses acting now.</div>
+    </div>
+  </div>
+</div>
+</section>
+
+<!-- ══ TESTIMONIALS ══ -->
+<section id="testimonials">
+<div class="wrap">
+  <div class="tc reveal">
+    <div class="chip">Client Reviews</div>
+    <h2 class="section-h">Trusted by Local Businesses<br>Across the Region</h2>
+    <p class="section-p">Here's what business owners in Gujrat and surrounding cities say about working with SignalRank Digital.</p>
+  </div>
+  <div class="tg">
+    <div class="tc-card reveal delay-1">
+      <div class="tc-stars">★★★★★</div>
+      <p class="tc-txt">"We went from page 3 to the top of Google Maps in just 8 weeks. Our phone never stops ringing. SignalRank Digital completely transformed how customers find us."</p>
+      <div class="tc-foot">
+        <div class="tc-av" style="background:linear-gradient(135deg,#1252A3,#1A68CC)">AK</div>
+        <div><div class="tc-nm">Ahmed Khan</div><div class="tc-bz">Restaurant Owner · Gujrat</div><div class="tc-ver">✓ Verified Google Review</div></div>
+      </div>
+    </div>
+    <div class="tc-card reveal delay-2">
+      <div class="tc-stars">★★★★★</div>
+      <p class="tc-txt">"Patient trust is everything for a clinic. Our profile is now fully professional, we have 40+ genuine reviews, and new patients mention finding us on Google every day."</p>
+      <div class="tc-foot">
+        <div class="tc-av" style="background:linear-gradient(135deg,#00897B,#00ACC1)">FA</div>
+        <div><div class="tc-nm">Dr. Fatima Ali</div><div class="tc-bz">Medical Clinic · Kharian</div><div class="tc-ver">✓ Verified Google Review</div></div>
+      </div>
+    </div>
+    <div class="tc-card reveal delay-3">
+      <div class="tc-stars">★★★★★</div>
+      <p class="tc-txt">"I was skeptical at first, but the numbers don't lie. Website visits up 200%, foot traffic noticeably higher. The monthly reports show exactly what's happening. Truly professional."</p>
+      <div class="tc-foot">
+        <div class="tc-av" style="background:linear-gradient(135deg,#C8961E,#F5B731)">MR</div>
+        <div><div class="tc-nm">Muhammad Rauf</div><div class="tc-bz">Auto Dealer · Jhelum</div><div class="tc-ver">✓ Verified Google Review</div></div>
+      </div>
+    </div>
+  </div>
+</div>
+</section>
+
+<!-- ══ PROCESS ══ -->
+<section id="process">
+  <div class="proc-orb"></div>
+  <div class="wrap">
+    <div class="tc reveal">
+      <div class="chip light">Our Process</div>
+      <h2 class="section-h white">A Systematic Path<br>to Local Dominance</h2>
+      <p class="section-p white">Every engagement follows a proven, repeatable framework built on data, strategic insight, and continuous optimization.</p>
+    </div>
+    <div class="proc-steps">
+      <div class="ps reveal delay-1">
+        <div class="ps-num">📞</div>
+        <div class="ps-body">
+          <div class="ps-h">Free Consultation</div>
+          <p class="ps-p">A no-obligation conversation to understand your business, goals, and current online presence before any commitment.</p>
+        </div>
+      </div>
+      <div class="ps reveal delay-2">
+        <div class="ps-num">🔎</div>
+        <div class="ps-body">
+          <div class="ps-h">Business Analysis</div>
+          <p class="ps-p">Deep audit of your Google profile, website, citations, competitors, and keyword opportunities in your target area.</p>
+        </div>
+      </div>
+      <div class="ps reveal delay-3">
+        <div class="ps-num">🗺️</div>
+        <div class="ps-body">
+          <div class="ps-h">Strategy Development</div>
+          <p class="ps-p">A customized, prioritized optimization roadmap tailored to your specific business category and target market.</p>
+        </div>
+      </div>
+      <div class="ps reveal delay-4">
+        <div class="ps-num">🚀</div>
+        <div class="ps-body">
+          <div class="ps-h">Implementation</div>
+          <p class="ps-p">Methodical execution of all optimizations — profile, citations, content, on-page SEO, and review strategy.</p>
+        </div>
+      </div>
+      <div class="ps reveal delay-4">
+        <div class="ps-num">📊</div>
+        <div class="ps-body">
+          <div class="ps-h">Growth Tracking</div>
+          <p class="ps-p">Monthly reports with transparent metrics — rankings, calls, traffic, and leads — with ongoing refinement and optimization.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ LEAD FORM ══ -->
+<section id="lead">
+<div class="wrap">
+  <div class="lead-wrap">
+    <div class="lead-l reveal-l">
+      <div class="chip teal">Start Today — It's Free</div>
+      <h2 class="section-h">Get Your Free<br>Local SEO Consultation</h2>
+      <p class="section-p">Find out exactly where your business stands online and what it takes to rank #1 in your area. No commitment. No sales pressure. Just clarity.</p>
+      <div class="lead-perks" style="margin-top:28px">
+        <div class="lperk"><div class="lperk-ico">✅</div>Free Google Business Profile audit</div>
+        <div class="lperk"><div class="lperk-ico">✅</div>Competitor ranking analysis included</div>
+        <div class="lperk"><div class="lperk-ico">✅</div>Custom growth roadmap for your business</div>
+        <div class="lperk"><div class="lperk-ico">✅</div>Response guaranteed within 24 hours</div>
+      </div>
+    </div>
+    <div class="form-box reveal-r">
+      <div class="form-h">Request Your Free Audit</div>
+      <form onsubmit="doSubmit(event)">
+        <div class="fg-row">
+          <div class="fg"><label>Your Name</label><input type="text" placeholder="Full name" required></div>
+          <div class="fg"><label>Business Name</label><input type="text" placeholder="Your business" required></div>
+        </div>
+        <div class="fg-row">
+          <div class="fg"><label>Phone Number</label><input type="tel" placeholder="+92 300 0000000" required></div>
+          <div class="fg"><label>Email Address</label><input type="email" placeholder="you@email.com"></div>
+        </div>
+        <div class="fg"><label>Service Interested In</label>
+          <select required>
+            <option value="" disabled selected>Select a service</option>
+            <option>Google Business Profile Optimization</option>
+            <option>Local SEO</option>
+            <option>Social Media Management</option>
+            <option>Website SEO Audit</option>
+            <option>All Services / Not Sure Yet</option>
+          </select>
+        </div>
+        <div class="fg"><label>Tell Us About Your Business</label><textarea placeholder="Your business type, current challenges, goals you'd like to achieve..."></textarea></div>
+        <button type="submit" class="submit-btn" id="subBtn">Request Free Audit →</button>
+        <div class="form-note">🔒 Your information is strictly private. No spam, ever.</div>
+      </form>
+    </div>
+  </div>
+</div>
+</section>
+
+<!-- ══ FAQ ══ -->
+<section id="faq">
+<div class="wrap">
+  <div class="tc reveal">
+    <div class="chip">Common Questions</div>
+    <h2 class="section-h">Frequently Asked<br>Questions</h2>
+  </div>
+  <div class="faq-list">
+    <div class="fi reveal">
+      <div class="fiq" onclick="faqToggle(this)">What is Google Business Profile Optimization? <svg viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></svg></div>
+      <div class="fia">Google Business Profile (formerly Google My Business) is a free listing appearing when customers search for your business or related services on Google Search and Maps. Optimization means systematically improving every element — categories, keywords, photos, reviews, and posts — so your listing ranks higher and converts more searchers into paying customers.</div>
+    </div>
+    <div class="fi reveal">
+      <div class="fiq" onclick="faqToggle(this)">How long does Local SEO take to produce results? <svg viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></svg></div>
+      <div class="fia">Most clients see measurable Google Business Profile improvements within 4–8 weeks, and broader organic SEO gains within 3–6 months. The timeline depends on your starting baseline, competition level, and consistency of implementation. We set clear, realistic expectations from day one and provide monthly data so you always know exactly where you stand.</div>
+    </div>
+    <div class="fi reveal">
+      <div class="fiq" onclick="faqToggle(this)">Do you work with small and medium-sized businesses? <svg viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></svg></div>
+      <div class="fia">Absolutely. The majority of our clients are small and medium-sized local businesses — restaurants, clinics, salons, retail stores, auto dealers, contractors, and service providers. Local SEO levels the playing field, enabling smaller businesses to outrank much larger competitors when optimized with precision. Our packages are designed to deliver strong ROI at every scale.</div>
+    </div>
+    <div class="fi reveal">
+      <div class="fiq" onclick="faqToggle(this)">Which cities and areas do you currently serve? <svg viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></svg></div>
+      <div class="fia">We primarily serve businesses in Gujrat, Kharian, Wazirabad, and Jhelum, with deep local market knowledge in each city. We also work with businesses in other cities across Punjab — contact us to discuss your location. Google Business Profile and website SEO services are available for businesses anywhere in Pakistan.</div>
+    </div>
+    <div class="fi reveal">
+      <div class="fiq" onclick="faqToggle(this)">What makes SignalRank Digital different from other agencies? <svg viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></svg></div>
+      <div class="fia">Three meaningful differences: First, we are led by a Telecommunication Engineer giving us a technical depth most marketing agencies simply cannot match. Second, we focus exclusively on local businesses in our region, meaning we understand the specific competitive dynamics and customer behavior of each market we serve. Third, you work directly with the founder throughout your entire engagement — ensuring strategic continuity and full accountability.</div>
+    </div>
+    <div class="fi reveal">
+      <div class="fiq" onclick="faqToggle(this)">How do I get started? <svg viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></svg></div>
+      <div class="fia">Simply fill out the free consultation form above with your name, business name, and contact details. We will reach out within 24 hours to schedule your free audit and strategy conversation. You don't need to prepare anything in advance — just submit the form and we'll handle everything from there.</div>
+    </div>
+  </div>
+</div>
+</section>
+
+<!-- ══ FOOTER ══ -->
+<footer>
+<div class="wrap">
+  <div class="ft-grid">
+    <div class="ft-brand">
+      <a href="#" class="logo">
+        <div class="logo-ico"><svg viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2.5"><polyline points="2,18 7,10 11,14 15,7 19,12"/><circle cx="19" cy="5" r="2" fill="white" stroke="none"/></svg></div>
+        <span class="logo-txt">Signal<em>Rank</em> Digital</span>
+      </a>
+      <p class="ft-desc">Helping local businesses in Gujrat and surrounding cities get discovered online, rank higher on Google, and generate more qualified leads every month.</p>
+      <div class="ft-soc">
+        <a href="#" class="soc-btn" aria-label="Facebook">📘</a>
+        <a href="#" class="soc-btn" aria-label="Instagram">📸</a>
+        <a href="#" class="soc-btn" aria-label="WhatsApp">💬</a>
+        <a href="#" class="soc-btn" aria-label="LinkedIn">💼</a>
+      </div>
+    </div>
+    <div class="ft-col">
+      <h5>Services</h5>
+      <ul>
+        <li><a href="#services">Google Business Profile</a></li>
+        <li><a href="#services">Local SEO</a></li>
+        <li><a href="#services">Social Media Management</a></li>
+        <li><a href="#services">Website SEO Audit</a></li>
+      </ul>
+    </div>
+    <div class="ft-col">
+      <h5>Quick Links</h5>
+      <ul>
+        <li><a href="#why">Why Choose Us</a></li>
+        <li><a href="#results">Our Results</a></li>
+        <li><a href="#areas">Areas We Serve</a></li>
+        <li><a href="#testimonials">Client Reviews</a></li>
+        <li><a href="#process">Our Process</a></li>
+        <li><a href="#lead">Free Consultation</a></li>
+      </ul>
+    </div>
+    <div class="ft-col">
+      <h5>Contact</h5>
+      <div class="ft-contact">
+        <div class="fci"><div class="fci-ico">📍</div>Gujrat, Punjab, Pakistan</div>
+        <div class="fci"><div class="fci-ico">📞</div><a href="tel:+923324458391">0332 4458391</a></div>
+        <div class="fci"><div class="fci-ico">📧</div><a href="mailto:mapranksolutions@gmail.com">mapranksolutions@gmail.com</a></div>
+        <div class="fci"><div class="fci-ico">🕐</div>Mon–Fri · 9:00 AM – 6:00 PM</div>
+      </div>
+    </div>
+  </div>
+  <div class="ft-btm">
+    <span>© 2025 SignalRank Digital. All rights reserved. · Gujrat, Pakistan</span>
+    <span><a href="#">Privacy Policy</a> &nbsp;·&nbsp; <a href="#">Terms of Service</a></span>
+  </div>
+</div>
+</footer>
+
+<!-- ══ FLOATING WHATSAPP ══ -->
+<div class="wa-wrap">
+  <div class="wa-tip">Chat on WhatsApp</div>
+  <a href="https://wa.me/923324458391" target="_blank" rel="noopener" class="wa-btn" aria-label="WhatsApp">
+    <svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.123.555 4.112 1.524 5.84L.057 23.494l5.808-1.449A11.945 11.945 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 22c-1.891 0-3.659-.506-5.184-1.391l-.371-.221-3.449.861.876-3.351-.243-.386A10 10 0 012 12c0-5.514 4.486-10 10-10s10 4.486 10 10-4.486 10-10 10z"/></svg>
+  </a>
+</div>
+
+<!-- ══ MOBILE STICKY CTA ══ -->
+<div class="mob-bar">
+  <a href="tel:+923324458391" class="btn btn-ghost" style="flex:0 0 auto;padding:12px 18px">📞 Call</a>
+  <a href="#lead" class="btn btn-blue" style="flex:1;justify-content:center">Get Free Consultation →</a>
+</div>
+
+<script>
+/* ── HEADER SCROLL ── */
+const hdr=document.getElementById('hdr');
+window.addEventListener('scroll',()=>hdr.classList.toggle('solid',scrollY>24),{passive:true});
+
+/* ── HAMBURGER ── */
+const ham=document.getElementById('hamBtn');
+const mobNav=document.getElementById('mob-nav');
+ham.addEventListener('click',()=>{
+  ham.classList.toggle('open');
+  mobNav.classList.toggle('open');
+});
+document.querySelectorAll('#mob-nav a').forEach(a=>a.addEventListener('click',()=>{
+  ham.classList.remove('open');
+  mobNav.classList.remove('open');
+}));
+
+/* ── DARK MODE ── */
+function toggleDM(){document.body.classList.toggle('dm')}
+document.getElementById('dmBtn').addEventListener('click',toggleDM);
+// show second toggle on mobile
+const dmBtn2=document.getElementById('dmBtn2');
+if(window.innerWidth<900){dmBtn2.style.display='block';dmBtn2.addEventListener('click',toggleDM)}
+
+/* ── COUNTER ── */
+function cnt(el,target,dur){
+  const s=performance.now();
+  const tick=now=>{
+    const p=Math.min((now-s)/dur,1);
+    el.childNodes[0].textContent=Math.floor(p*target);
+    if(p<1)requestAnimationFrame(tick);
+    else el.childNodes[0].textContent=target;
+  };
+  requestAnimationFrame(tick);
+}
+
+/* ── INTERSECTION OBSERVER ── */
+const io=new IntersectionObserver(entries=>{
+  entries.forEach(e=>{
+    if(e.isIntersecting){e.target.classList.add('visible');io.unobserve(e.target)}
+  });
+},{threshold:.14});
+document.querySelectorAll('.reveal,.reveal-l,.reveal-r').forEach(el=>io.observe(el));
+
+/* ── METRIC COUNTERS ── */
+const mio=new IntersectionObserver(entries=>{
+  entries.forEach(e=>{
+    if(e.isIntersecting&&!e.target.dataset.done){
+      e.target.dataset.done='1';
+      cnt(document.getElementById('m1'),280,1600);
+      cnt(document.getElementById('m2'),3,1000);
+      cnt(document.getElementById('m3'),94,1600);
+      cnt(document.getElementById('m4'),500,1600);
+    }
+  });
+},{threshold:.3});
+const mb=document.getElementById('metrics-band');
+if(mb)mio.observe(mb);
+
+/* hero counters on load */
+window.addEventListener('load',()=>{
+  setTimeout(()=>{
+    cnt(document.getElementById('h1'),150,1800);
+    cnt(document.getElementById('h2'),280,1800);
+    cnt(document.getElementById('h3'),4,1000);
+  },900);
+});
+
+/* ── BEFORE / AFTER ── */
+const bars=[
+  {fill:'bf1',val:'bv1',bw:'22%',aw:'85%',bv:'840',av:'4,280'},
+  {fill:'bf2',val:'bv2',bw:'18%',aw:'72%',bv:'68',av:'312'},
+  {fill:'bf3',val:'bv3',bw:'15%',aw:'68%',bv:'44',av:'186'},
+  {fill:'bf4',val:'bv4',bw:'22%',aw:'90%',bv:'210',av:'924'},
+];
+function showBA(mode){
+  const isA=mode==='a';
+  document.getElementById('tabB').classList.toggle('on',!isA);
+  document.getElementById('tabA').classList.toggle('on',isA);
+  bars.forEach(b=>{
+    const f=document.getElementById(b.fill);
+    document.getElementById(b.val).textContent=isA?b.av:b.bv;
+    f.style.width=isA?b.aw:b.bw;
+    f.style.background=isA?'linear-gradient(90deg,#1252A3,#00B4D8)':'rgba(18,82,163,.25)';
+  });
+}
+
+/* ── AREA TOGGLE ── */
+function toggleAC(el){
+  document.querySelectorAll('.ac').forEach(c=>c.classList.remove('on'));
+  el.classList.add('on');
+}
+
+/* ── FAQ ── */
+function faqToggle(el){
+  const fi=el.closest('.fi');
+  const was=fi.classList.contains('open');
+  document.querySelectorAll('.fi').forEach(f=>f.classList.remove('open'));
+  if(!was)fi.classList.add('open');
+}
+
+/* ── FORM SUBMIT ── */
+function doSubmit(e){
+  e.preventDefault();
+  const b=document.getElementById('subBtn');
+  b.textContent='✓ Sent! We\'ll be in touch within 24 hours.';
+  b.style.background='linear-gradient(135deg,#00897B,#00ACC1)';
+  b.disabled=true;
+}
+</script>
+</body>
+</html>
